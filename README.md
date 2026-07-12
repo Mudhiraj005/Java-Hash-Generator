@@ -1,122 +1,75 @@
-```markdown
 # 🔐 Java Hash Generator
 
-A menu-driven Java console application that generates and compares cryptographic hashes using Java's built-in `MessageDigest` API.
+A Java console application for generating and comparing cryptographic hashes using the **Java Security `MessageDigest` API**.
 
-This project was built to understand the fundamentals of cryptographic hashing, Java object-oriented programming, and secure data verification.
-
----
-
-## 📌 Features
-
-- 🔑 Generate hashes from user input
-- 🔍 Compare two hashes for equality
-- 📚 Display all hashing algorithms supported by the installed JDK
-- 🛡️ Supports multiple hashing algorithms
-- 🖥️ Interactive menu-driven console interface
-- 📦 Clean Object-Oriented Programming (OOP) design
+This project demonstrates the fundamentals of cryptographic hashing and Java Object-Oriented Programming (OOP) through a simple, menu-driven console interface.
 
 ---
 
-## 🔐 Supported Hashing Algorithms
+## ✨ Features
 
-- MD2
-- MD5
-- SHA-1
-- SHA-224
-- SHA-256
-- SHA-384
-- SHA-512
-- SHA-512/224
-- SHA-512/256
-- SHA3-224
-- SHA3-256
-- SHA3-384
-- SHA3-512
-
-> **Note:** The list of available algorithms may vary depending on the installed Java Development Kit (JDK).
+* 🔑 Generate cryptographic hashes from user input.
+* 🔍 Compare two hash values.
+* 📚 Display all `MessageDigest` algorithms supported by the installed JDK.
+* 🛡️ Support for multiple hashing algorithms, including SHA-2 and SHA-3.
+* 🖥️ Interactive menu-driven console application.
 
 ---
 
-# 🏗️ Project Structure
+## 🔐 Supported Algorithms
 
-```
+* MD2
+* MD5
+* SHA-1
+* SHA-224
+* SHA-256
+* SHA-384
+* SHA-512
+* SHA-512/224
+* SHA-512/256
+* SHA3-224
+* SHA3-256
+* SHA3-384
+* SHA3-512
 
+> **Note:** The supported algorithms depend on the installed Java runtime.
+
+---
+
+## 🏗️ Project Structure
+
+```text
 Java-Hash-Generator
 │
 ├── README.md
 ├── .gitignore
 │
 └── src
-└── HashGenerator
-├── Main.java
-├── Menu.java
-└── HashGenerator.java
-
-````
-
----
-
-# 📖 Class Overview
-
-### Main.java
-
-- Entry point of the application
-- Creates the `Menu` object
-- Starts the application
+    └── HashGenerator
+        ├── Main.java
+        ├── Menu.java
+        └── HashGenerator.java
+```
 
 ---
 
-### Menu.java
+## ⚙️ Technologies Used
 
-Handles all user interactions.
-
-Responsibilities:
-
-- Display the main menu
-- Read user input
-- Select hashing algorithm
-- Generate hashes
-- Compare hashes
-- Display supported algorithms
+* Java
+* Java Security API (`MessageDigest`)
+* Object-Oriented Programming (OOP)
+* Git
+* GitHub
+* Visual Studio Code
 
 ---
 
-### HashGenerator.java
-
-Contains the application's cryptographic logic.
-
-Responsibilities:
-
-- Generate hashes using `MessageDigest`
-- Convert hash bytes into hexadecimal format
-- Compare two hashes
-
----
-
-# ⚙️ Technologies Used
-
-- Java
-- Object-Oriented Programming (OOP)
-- Java MessageDigest API
-- Java Security Package
-- Git
-- GitHub
-
----
-
-# 🚀 How to Run
+## 🚀 Getting Started
 
 ### Clone the repository
 
 ```bash
 git clone https://github.com/Mudhiraj005/Java-Hash-Generator.git
-````
-
-### Navigate to the project
-
-```bash
-cd Java-Hash-Generator
 ```
 
 ### Compile
@@ -133,9 +86,9 @@ java -cp src HashGenerator.Main
 
 ---
 
-# 💻 Sample Output
+## 💻 Sample Output
 
-```
+```text
 =========================
       HASH GENERATOR
 =========================
@@ -144,90 +97,26 @@ java -cp src HashGenerator.Main
 2. Compare Hashes
 3. Show Available Algorithms
 4. Exit
-
-Enter Choice:
 ```
 
 ---
 
-## Example
-
-Input
-
-```
-Message:
-hello
-
-Algorithm:
-SHA-256
-```
-
-Output
-
-```
-Algorithm : SHA-256
-
-Generated Hash
--------------------------------
-2cf24dba5fb0a30e26e83b2ac5b9e29e...
-```
-
----
-
-# 📚 Concepts Learned
-
-This project helped reinforce:
-
-* Java Packages
-* Classes and Objects
-* Encapsulation
-* Methods and Return Types
-* Method Parameters
-* Loops
-* Switch Statements
-* Exception Handling
-* Scanner Class
-* StringBuilder
-* Byte Arrays (`byte[]`)
-* Hexadecimal Conversion
-* Java Security API
-* MessageDigest
-* Git and GitHub
-
----
-
-# 🔮 Future Enhancements
+## 🚀 Future Enhancements
 
 * 📁 File Hash Generator
 * 🔍 File Integrity Verification
-* 💾 Save Hash History
-* 📄 Export Reports
-* 🎨 Improved Console UI
+* 💾 Hash History
 * 🖥️ Swing / JavaFX GUI
-* 🔑 Password Hashing (bcrypt / Argon2)
-* 🌐 REST API Integration
+* 🔐 Password Hashing (bcrypt / Argon2)
 
 ---
 
-# 🤝 Contributing
-
-Suggestions and improvements are always welcome.
-
-If you have ideas to improve this project, feel free to fork the repository and submit a pull request.
-
----
-
-# 👨‍💻 Author
+## 👨‍💻 Author
 
 **Vanam Chenchu Puneeth**
 
-* GitHub: https://github.com/Mudhiraj005
+GitHub: https://github.com/Mudhiraj005
 
 ---
 
-## ⭐ Support
-
-If you found this project helpful or interesting, consider giving it a ⭐ on GitHub!
-
-```
-```
+⭐ If you found this project useful, consider giving it a star on GitHub!
